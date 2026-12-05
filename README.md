@@ -1,5 +1,7 @@
 # lot-genealogy-tracer
 
+[![ci](https://github.com/andrew-myers-collab/lot-genealogy-tracer/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/lot-genealogy-tracer/actions/workflows/ci.yml)
+
 ## Problem
 
 When a supplier lot or a finished lot is suspect, a quality, supply chain, or operations team must
