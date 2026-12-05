@@ -1,0 +1,10 @@
+item,description,uom,type
+DEMO-RAW-01,Demo raw material 1,EA,raw
+DEMO-RAW-02,Demo raw material 2,EA,raw
+DEMO-RAW-03,Demo raw material 3,EA,raw
+DEMO-RAW-04,Demo raw material 4,EA,raw
+DEMO-SUB-01,Demo subassembly 1,EA,intermediate
+DEMO-SUB-02,Demo subassembly 2,EA,intermediate
+DEMO-FG-01,Demo finished product 1,EA,finished
+DEMO-FG-02,Demo finished product 2,EA,finished
+DEMO-FG-03,Demo finished product 3,EA,finished

@@ -1,0 +1,3 @@
+receipt_id,date,supplier,item,lot,qty
+RCV-1001,2026-02-01,Demo Supplier A,DEMO-RAW-01,SL-1101,100
+RCV-1002,2026-02-01,Demo Supplier B,DEMO-RAW-02,SL-1102,100

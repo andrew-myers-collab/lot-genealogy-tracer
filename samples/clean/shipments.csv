@@ -1,0 +1,3 @@
+shipment_id,date,customer_id,item,lot,qty
+SHP-1001,2026-02-10,CUST-001,DEMO-FG-01,FG-1301,30
+SHP-1002,2026-02-12,CUST-002,DEMO-FG-01,FG-1301,20
